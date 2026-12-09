@@ -1,0 +1,20 @@
+{
+  "component_groups": 21,
+  "mesh_count": 218,
+  "commercial_parts_not_STL": true,
+  "dimensions_are_assumptions": true,
+  "gate_chute_interferences": [],
+  "gate_angles_checked_degrees": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35
+  ],
+  "wiring_electrically_validated": false,
+  "mounting_holes_validated": false,
+  "between_commercial_groups_interferences": []
+}

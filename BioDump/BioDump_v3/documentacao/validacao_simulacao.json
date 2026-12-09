@@ -1,0 +1,114 @@
+{
+  "coppelia_version": 41000,
+  "simulation_time_s": 343.0500000000437,
+  "last_state": "CONCLUIDO",
+  "passed": true,
+  "max_observed_human_speed_m_s": 0.4500000000000024,
+  "result": {
+    "completed": 3,
+    "distance": 38.0461,
+    "stops": 1,
+    "person_wall_violations": 0,
+    "person_min_clearance_m": 0.17,
+    "person_travel_m": 6.2,
+    "person_finished": true,
+    "events": [
+      {
+        "time": 0.0,
+        "state": "INDO_COLETAR: Sala 101"
+      },
+      {
+        "time": 26.85,
+        "state": "AGUARDANDO_CARGA: Sala 101"
+      },
+      {
+        "time": 29.85,
+        "state": "INDO_EXPURGO"
+      },
+      {
+        "time": 55.2,
+        "state": "PARADA_OBSTACULO"
+      },
+      {
+        "time": 97.45,
+        "state": "CONFERINDO_ACOPLAMENTO"
+      },
+      {
+        "time": 99.0,
+        "state": "ABRINDO_ALCAPAO"
+      },
+      {
+        "time": 101.05,
+        "state": "DESCARTANDO"
+      },
+      {
+        "time": 101.1,
+        "state": "FECHANDO_ALCAPAO"
+      },
+      {
+        "time": 103.15,
+        "state": "INDO_COLETAR: Laboratorio"
+      },
+      {
+        "time": 149.3,
+        "state": "AGUARDANDO_CARGA: Laboratorio"
+      },
+      {
+        "time": 152.3,
+        "state": "INDO_EXPURGO"
+      },
+      {
+        "time": 199.55,
+        "state": "CONFERINDO_ACOPLAMENTO"
+      },
+      {
+        "time": 201.05,
+        "state": "ABRINDO_ALCAPAO"
+      },
+      {
+        "time": 203.05,
+        "state": "DESCARTANDO"
+      },
+      {
+        "time": 203.1,
+        "state": "FECHANDO_ALCAPAO"
+      },
+      {
+        "time": 205.1,
+        "state": "INDO_COLETAR: Sala 102"
+      },
+      {
+        "time": 235.3,
+        "state": "AGUARDANDO_CARGA: Sala 102"
+      },
+      {
+        "time": 238.3,
+        "state": "INDO_EXPURGO"
+      },
+      {
+        "time": 271.1,
+        "state": "CONFERINDO_ACOPLAMENTO"
+      },
+      {
+        "time": 272.6,
+        "state": "ABRINDO_ALCAPAO"
+      },
+      {
+        "time": 274.6,
+        "state": "DESCARTANDO"
+      },
+      {
+        "time": 274.65,
+        "state": "FECHANDO_ALCAPAO"
+      },
+      {
+        "time": 276.65,
+        "state": "RETORNANDO_BASE"
+      },
+      {
+        "time": 343.05,
+        "state": "CONCLUIDO"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+# Ruflo local secrets and runtime data
+.env
+.env.local
+.env.*.local
+.claude-flow/data/
+.claude-flow/logs/
+.claude-flow/sessions/
+
+# Codex local configuration
+.codex/
+
+# Local environments, credentials, and coordination state
+.git/
+.aws/
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.env.*
+*.pem
+*.key
+.claude-flow/
+.swarm/
+# Claude Flow runtime data
+# Environment variables
