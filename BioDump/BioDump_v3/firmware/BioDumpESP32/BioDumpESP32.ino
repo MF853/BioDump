@@ -9,6 +9,7 @@
 #include "navegacao.h"
 
 const char* SSID = "BioDump";
+const char* SENHA = "biodump123";
 
 // ---- Pinos -----------------------------------------------------------------
 const int IN1 = 27, IN2 = 26;  // lado esquerdo  (mesma pinagem do ProjetoRobotica)
@@ -386,13 +387,7 @@ void setup() {
   Serial2.setRxBufferSize(4096);  // folga enquanto o servidor web ou o ICP ocupam o loop
   Serial2.begin(230400, SERIAL_8N1, LIDAR_RX, -1);
 
-  WiFi.mode(WIFI_AP);
-  char senha[33];
-  snprintf(senha, sizeof(senha), "%08lx%08lx%08lx%08lx",
-           (unsigned long)esp_random(), (unsigned long)esp_random(),
-           (unsigned long)esp_random(), (unsigned long)esp_random());
-  WiFi.softAP(SSID, senha);
-  Serial.printf("[WIFI] Senha desta sessão: %s\n", senha);
+  WiFi.softAP(SSID, SENHA);
   Serial.printf("[WIFI] Conecte em %s e abra http://%s\n", SSID, WiFi.softAPIP().toString().c_str());
   server.on("/", [] { server.send(200, "text/html", PAGINA); });
   server.on("/cmd", handleCmd);
